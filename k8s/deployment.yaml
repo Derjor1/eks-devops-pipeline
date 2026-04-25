@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: eks-devops-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: eks-devops-app
+  template:
+    metadata:
+      labels:
+        app: eks-devops-app
+    spec:
+      containers:
+        - name: eks-devops-app
+          image: 883627150323.dkr.ecr.us-east-2.amazonaws.com/eks-devops-app:v1
+          ports:
+            - containerPort: 3000
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"

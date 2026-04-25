@@ -1,0 +1,17 @@
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/*.tfvars
+
+# Node
+app/node_modules/
+app/npm-debug.log
+
+# macOS
+.DS_Store
+
+# Local env/secrets
+.env
+*.pemc
